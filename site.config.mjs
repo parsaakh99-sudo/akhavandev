@@ -50,8 +50,8 @@ export default {
       label: "Process",
       title: "Process · Akhavan Developers",
       description: "How a website with Akhavan Developers works: a short call, a free sample, the build, then launch and handoff.",
-      hero: { eyebrow: "Process", title: "How it works.", lead: "Four steps from a first call to a live site, and you see a real sample before you pay for anything." },
-      teaser: { eyebrow: "Process", title: "How it works", lead: "Four steps, and a free sample before you pay.", cta: "See the process" },
+      hero: { eyebrow: "Process", title: "How it works.", lead: "Four steps from a first call to a live site. You see a real sample first, and you pay nothing until your site is live and you’re happy with it." },
+      teaser: { eyebrow: "Process", title: "How it works", lead: "Four steps, a free sample, and you pay nothing until your site is live.", cta: "See the process" },
     },
     contact: {
       path: "/contact",
@@ -70,7 +70,7 @@ export default {
     // The last word of the title is lit in the accent colour.
     title: "Websites that get you booked.",
     lead:
-      "I design and build fast, hand-coded sites for salons, contractors and service businesses. Before you pay anything, I make you a sample homepage. When it launches, the site, the code and the domain are all in your name.",
+      "I design and build fast, hand-coded sites for salons, contractors and service businesses. First I make you a free sample homepage, and you pay nothing until your site is live and you’re happy with it. When it launches, the site, the code and the domain are all in your name.",
     cta: "Start a project",
     secondary: "See the work",
   },
@@ -82,7 +82,7 @@ export default {
     alt: "A laptop and a phone on a dark desk at dusk, both showing a clean small-business website",
     kicker: "Open spot · Dallas–Fort Worth · 2026",
     title: "Your business could be next.",
-    body: "I’m taking on new client sites now. You get a free sample homepage before you pay anything, and the finished site, code and domain are yours.",
+    body: "I’m taking on new client sites now. You get a free sample homepage, you pay nothing until your site is live and you’re happy with it (split into two payments if you like), and the finished site, code and domain are yours.",
     cta: "Start a project",
   },
 
@@ -230,7 +230,7 @@ export default {
       title: "Two sites? The second is 30% off.",
       body: "Need two websites? The second one is 30% off. Great for a second location, a sister business, or a friend’s shop.",
     },
-    body: "Hand-coded, fast on phones, and yours to keep: the code, hosting and domain are in your name.",
+    body: "Hand-coded, fast on phones, and yours to keep: the code, hosting and domain are in your name. Pay nothing until your site is live and you’re happy with it, in one payment or two.",
     tiers: [
       {
         name: "Starter",
@@ -304,7 +304,7 @@ export default {
   ],
 
   // Words that scroll across the band under the hero.
-  marquee: ["Hand-coded", "Fast on phones", "Booking built in", "Found on Google", "You own it all", "Free sample first"],
+  marquee: ["Hand-coded", "Fast on phones", "Booking built in", "Found on Google", "You own it all", "Free sample first", "Pay when it’s live"],
 
   promises: [
     "Hand-coded, so pages load fast",
@@ -315,7 +315,7 @@ export default {
 
   process: [
     { title: "A short call", image: "process-call", body: "We talk about your business, your customers and what the site has to do." },
-    { title: "A free sample", image: "process-sample", body: "I build a sample homepage with your real details. You decide if you want the rest." },
+    { title: "A free sample", image: "process-sample", body: "I build a sample homepage with your real details. You decide if you want the rest, and you pay nothing until it’s live." },
     { title: "The build", image: "process-build", body: "The full site, with your photos, services and booking. You review it before anything goes live." },
     { title: "Launch and handoff", image: "process-launch", body: "The site goes live on your domain, and everything moves into your accounts, with a plain-English guide." },
   ],
