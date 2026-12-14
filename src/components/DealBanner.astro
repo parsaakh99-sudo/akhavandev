@@ -1,5 +1,5 @@
 ---
-import { site, sale } from "../lib/site";
+import { site, sale, saleOff, saleHeadline } from "../lib/site";
 const deal = site.websites.deal;
 // The deal shows only once its checkout links exist, so no one is sent to email to buy.
 // During the holiday sale the sale takes its place (the two don't stack).
@@ -10,9 +10,9 @@ const needsCode = sale && site.websites.tiers.some((t) => !t.saleStripe);
 {
   sale ? (
     <div class="deal deal--holiday" data-reveal>
-      <span class="deal__badge deal__badge--holiday">{sale.percent}% off</span>
+      <span class="deal__badge deal__badge--holiday">{saleOff}</span>
       <div class="deal__text">
-        <p class="deal__title">{sale.name}: {sale.percent}% off every website package.</p>
+        <p class="deal__title">{sale.name}: {saleHeadline}.</p>
         <p class="muted">
           Until {sale.ends}.{needsCode && <> Enter code <strong>{sale.code}</strong> at checkout.</>}
         </p>

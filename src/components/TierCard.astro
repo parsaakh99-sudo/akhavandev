@@ -1,6 +1,6 @@
 ---
 import Checks from "./Checks.astro";
-import { site, buyUrl, sale, salePrice } from "../lib/site";
+import { site, buyUrl, sale, salePrice, saleOff } from "../lib/site";
 
 interface Props {
   tier: {
@@ -33,7 +33,7 @@ const showPair = !sale && t.pair?.stripe;
       <p class="price__amount price__amount--big sale-price">
         <span data-count>{salePrice(t.amount)}</span>
         <s class="sale-price__was"><span class="sr-only">was </span>{t.amount}</s>
-        <span class="sale-price__tag">{sale.percent}% off</span>
+        <span class="sale-price__tag">{saleOff}</span>
       </p>
     ) : (
       <p class="price__amount price__amount--big"><span data-count>{t.amount}</span></p>

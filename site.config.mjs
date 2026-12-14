@@ -240,6 +240,8 @@ export default {
         features: ["One page, built for phones first", "Tap-to-call and contact links", "Google-ready business details", "Launch on your domain"],
         cta: "Buy Starter",
         stripe: "https://buy.stripe.com/6oU7sMb6EdSreF43yMaAw09",
+        // Christmas sale checkout: $425, no code needed (Stripe price created Dec 14, 2026).
+        saleStripe: "https://buy.stripe.com/6oUfZigqYaGfbsSb1eaAw0i",
         // Two sites of this package, the second 30% off. Stripe Payment Link for the bundle.
         pair: { amount: "$1,275", was: "$1,500", stripe: "https://buy.stripe.com/fZu8wQb6EeWv7cC1qEaAw0c" },
       },
@@ -329,14 +331,18 @@ export default {
 
   // Brand colours from the Akhavan Developers logo: navy #0F1B2D, amber #F5A524.
   // Christmas sale. Set on: false after it ends and the site goes back to normal.
-  // While it is on: every website package shows 30% off, the colours turn Christmas, and snow falls.
+  // While it is on: each website package shows its sale price, the colours turn Christmas, and snow falls.
+  // `prices` sets a fixed sale price per package (Starter $750 -> $425 since Dec 14); a package not
+  // listed there gets `percent` off. `off` is the short badge text.
   // Checkout: each Buy button uses the tier's saleStripe link if set; otherwise buyers enter the code
-  // at Stripe checkout. Create the coupon in Stripe (30% off, code XMAS30) and tick
-  // "Allow promotion codes" on each package's Payment Link, or the button charges full price.
+  // at Stripe checkout (code XMAS30, 30% off, needs "Allow promotion codes" on the Payment Link).
   holiday: {
     on: true,
     name: "Christmas sale",
     percent: 30,
+    prices: { "$750": "$425" },
+    off: "$325 off",
+    headline: "Starter website $425, normally $750",
     ends: "December 26",
     code: "XMAS30",
     snow: true,

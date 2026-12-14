@@ -7,8 +7,14 @@ const money = (s: string) => Number(s.replace(/[^0-9.]/g, ""));
 const format = (n: number) => `$${n.toLocaleString("en-US")}`;
 
 // A package price with the sale taken off, rounded to the dollar: "$1,250" -> "$875".
+// A fixed sale price in `sale.prices` wins over the percentage.
 export const salePrice = (amount: string) =>
-  sale ? format(Math.round(money(amount) * (1 - sale.percent / 100))) : amount;
+  !sale ? amount : sale.prices?.[amount] ?? format(Math.round(money(amount) * (1 - sale.percent / 100)));
+
+// The short sale badge: "$325 off", or "30% off" when no fixed text is set.
+export const saleOff = sale ? sale.off ?? `${sale.percent}% off` : "";
+// The one-line sale message for banners.
+export const saleHeadline = sale ? sale.headline ?? `${sale.percent}% off every website package` : "";
 
 // While the sale is on, the Christmas colours replace the usual ones, and every
 // "from $750" on the site reads the sale price instead.
